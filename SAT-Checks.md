@@ -16,6 +16,7 @@
 - [ ] Gebruik java8 lambda voor functies
 - [ ] Nog andere java8 notatie optimalisaties
 - [ ] Check of binding aanwezig is in: CODEOWNERS, bom and feature file
+- [ ] Check if all words in label start with uppercase character
 
 ### Automatically report sat issues to pr
 
