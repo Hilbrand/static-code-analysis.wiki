@@ -4,24 +4,34 @@ Logging:
 - [ ] Geen toString in error messages (or any place when not needed)
 - [ ] Geen log to error
 - [ ] missing placeholders in log messages
-- [ ] Geen catch Exception als Exception niet gethrowed wordt.
+- [ ] Geen catch Exception als Exception niet gethrowed wordt: https://pmd.github.io/latest/pmd_rules_java_design.html#avoidcatchinggenericexception
 - [ ] Geen concatenation in log messages
 - [ ] Log ook exceptie variable
 - [ ] Logger final
 
 Other:
-- [ ] fields die final kunnen zijn final maken.
-- [ ] field sort order
+- [ ] check final fields: https://pmd.github.io/latest/pmd_rules_java_design.html#immutablefield
+- [ ] field sort order: http://checkstyle.sourceforge.net/config_coding.html#DeclarationOrder
 - [ ] Gebruik van `StandardCharsets` ipv literal: https://github.com/checkstyle/checkstyle/pull/5191/files
 - [ ] Method throws exceptie maar die wordt niet gethrowed. 
-- [ ] Try with close voor streams.
+- [ ] https://pmd.github.io/latest/pmd_rules_java_bestpractices.html#usetrywithresources
 - [ ] Gebruik interface ipv class (List ipv ArrayList)
 - [ ] Gebruik java8 lambda voor functies
 - [ ] Nog andere java8 notatie optimalisaties
+- [ ] https://pmd.github.io/latest/pmd_rules_java_performance.html#inefficientemptystringcheck
 - [ ] http://checkstyle.sourceforge.net/config_imports.html#RedundantImport
 - [ ] http://checkstyle.sourceforge.net/config_misc.html#NewlineAtEndOfFile
 - [ ] http://checkstyle.sourceforge.net/config_naming.html#StaticVariableName
-- [ ] 
+- [ ] http://checkstyle.sourceforge.net/config_modifier.html#RedundantModifier
+- [ ] http://checkstyle.sourceforge.net/config_modifier.html#ModifierOrder
+- [ ] https://pmd.github.io/latest/pmd_rules_java_performance.html#inefficientstringbuffering
+- [ ] https://pmd.github.io/latest/pmd_rules_java_performance.html#integerinstantiation, https://pmd.github.io/latest/pmd_rules_java_performance.html#longinstantiation
+- [ ] https://pmd.github.io/latest/pmd_rules_java_bestpractices.html#avoidprintstacktrace
+- [ ] https://pmd.github.io/latest/pmd_rules_java_bestpractices.html#loosecoupling
+- [ ] https://pmd.github.io/latest/pmd_rules_java_bestpractices.html#positionliteralsfirstincaseinsensitivecomparisons
+- [ ] https://pmd.github.io/latest/pmd_rules_java_bestpractices.html#systemprintln
+- [ ] https://pmd.github.io/latest/pmd_rules_java_bestpractices.html#unusedimports
+- [ ] https://pmd.github.io/latest/pmd_rules_java_bestpractices.html#usecollectionisempty
 
 openHAB specific:
 - [ ] Check of binding aanwezig is in: CODEOWNERS, bom and feature file
