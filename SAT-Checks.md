@@ -12,6 +12,7 @@ Exceptions:
 - [ ] https://pmd.github.io/latest/pmd_rules_java_errorprone.html#usecorrectexceptionlogging (related: https://github.com/openhab/static-code-analysis/pull/238)
 - [ ] Geen catch Exception als Exception niet gethrowed wordt: https://pmd.github.io/latest/pmd_rules_java_design.html#avoidcatchinggenericexception
 - [ ] Method throws exceptie maar die wordt niet gethrowed. 
+- [ ] InterruptedException goed afvangen
 
 Other:
 - [ ] check final fields: https://pmd.github.io/latest/pmd_rules_java_design.html#immutablefield
