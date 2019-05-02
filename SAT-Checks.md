@@ -12,7 +12,7 @@ Logging:
 Other:
 - [ ] fields die final kunnen zijn final maken.
 - [ ] field sort order
-- [ ] Gebruik van `StandardCharsets.UTF_8.name()` ipv string `UTF8`
+- [ ] Gebruik van `StandardCharsets` ipv literal: https://github.com/checkstyle/checkstyle/pull/5191/files
 - [ ] Method throws exceptie maar die wordt niet gethrowed. 
 - [ ] Try with close voor streams.
 - [ ] Gebruik interface ipv class (List ipv ArrayList)
