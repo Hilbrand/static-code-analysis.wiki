@@ -38,7 +38,7 @@ Other:
 openHAB specific:
 - [ ] Check of binding aanwezig is in: CODEOWNERS, bom and feature file
 - [ ] Check if all words in label start with uppercase character
-- [ ] Geen NoneNull annotation
+- [ ] Geen NoneNull annotation: http://checkstyle.sourceforge.net/config_regexp.html#RegexpMultiline
 - [ ] Null annotaties op fields en methods inline op zelfde regel.
 
 ### Automatically report sat issues to pr
