@@ -4,16 +4,19 @@ Logging:
 - [ ] Geen toString in error messages (or any place when not needed)
 - [ ] Geen log to error
 - [ ] missing placeholders in log messages
-- [ ] Geen catch Exception als Exception niet gethrowed wordt: https://pmd.github.io/latest/pmd_rules_java_design.html#avoidcatchinggenericexception
 - [ ] Geen concatenation in log messages
 - [ ] Log ook exceptie variable
 - [ ] Logger final
+
+Exceptions:
+- [ ] https://pmd.github.io/latest/pmd_rules_java_errorprone.html#usecorrectexceptionlogging (related: https://github.com/openhab/static-code-analysis/pull/238)
+- [ ] Geen catch Exception als Exception niet gethrowed wordt: https://pmd.github.io/latest/pmd_rules_java_design.html#avoidcatchinggenericexception
+- [ ] Method throws exceptie maar die wordt niet gethrowed. 
 
 Other:
 - [ ] check final fields: https://pmd.github.io/latest/pmd_rules_java_design.html#immutablefield
 - [ ] field sort order: http://checkstyle.sourceforge.net/config_coding.html#DeclarationOrder
 - [ ] Gebruik van `StandardCharsets` ipv literal: https://github.com/checkstyle/checkstyle/pull/5191/files
-- [ ] Method throws exceptie maar die wordt niet gethrowed. 
 - [ ] https://pmd.github.io/latest/pmd_rules_java_bestpractices.html#usetrywithresources
 - [ ] Gebruik interface ipv class (List ipv ArrayList)
 - [ ] Gebruik java8 lambda voor functies
