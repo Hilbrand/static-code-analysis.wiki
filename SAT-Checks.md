@@ -38,6 +38,7 @@ Other:
 - [ ] https://pmd.github.io/latest/pmd_rules_java_bestpractices.html#usecollectionisempty
 - [ ] https://pmd.github.io/latest/pmd_rules_java_design.html#excessivemethodlength
 - [ ] Geen `Thread.sleep`: http://checkstyle.sourceforge.net/config_regexp.html#RegexpMultiline
+- [ ] https://sevntu-checkstyle.github.io/sevntu.checkstyle/apidocs/com/github/sevntu/checkstyle/checks/coding/DiamondOperatorForVariableDefinitionCheck.html DiamondOperatorForVariableDefinitionCheck
 
 openHAB specific:
 - [ ] Check of binding aanwezig is in: CODEOWNERS, bom and feature file
