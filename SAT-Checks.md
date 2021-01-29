@@ -28,6 +28,10 @@ Other:
 - [ ] http://checkstyle.sourceforge.net/config_naming.html#StaticVariableName
 - [ ] http://checkstyle.sourceforge.net/config_modifier.html#RedundantModifier
 - [ ] http://checkstyle.sourceforge.net/config_modifier.html#ModifierOrder
+- [ ] https://checkstyle.sourceforge.io/config_coding.html#StringLiteralEquality
+- [ ] https://checkstyle.sourceforge.io/config_coding.html#SimplifyBooleanReturn
+- [ ] https://checkstyle.sourceforge.io/config_coding.html#SimplifyBooleanExpression
+- [ ] https://checkstyle.org/apidocs/com/puppycrawl/tools/checkstyle/checks/coding/EqualsAvoidNullCheck.html
 - [ ] https://pmd.github.io/latest/pmd_rules_java_performance.html#inefficientstringbuffering
 - [ ] https://pmd.github.io/latest/pmd_rules_java_performance.html#integerinstantiation, https://pmd.github.io/latest/pmd_rules_java_performance.html#longinstantiation
 - [ ] https://pmd.github.io/latest/pmd_rules_java_bestpractices.html#avoidprintstacktrace
@@ -37,6 +41,7 @@ Other:
 - [ ] https://pmd.github.io/latest/pmd_rules_java_bestpractices.html#unusedimports
 - [ ] https://pmd.github.io/latest/pmd_rules_java_bestpractices.html#usecollectionisempty
 - [ ] https://pmd.github.io/latest/pmd_rules_java_design.html#excessivemethodlength
+- [ ] https://pmd.github.io/latest/pmd_rules_java_errorprone.html#compareobjectswithequals
 - [ ] Geen `Thread.sleep`: http://checkstyle.sourceforge.net/config_regexp.html#RegexpMultiline
 - [ ] https://sevntu-checkstyle.github.io/sevntu.checkstyle/apidocs/com/github/sevntu/checkstyle/checks/coding/DiamondOperatorForVariableDefinitionCheck.html DiamondOperatorForVariableDefinitionCheck
 
