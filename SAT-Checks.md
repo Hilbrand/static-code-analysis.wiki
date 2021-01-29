@@ -23,11 +23,11 @@ Other:
 - [ ] Gebruik java8 lambda voor functies
 - [ ] Nog andere java8 notatie optimalisaties
 - [ ] https://pmd.github.io/latest/pmd_rules_java_performance.html#inefficientemptystringcheck
-- [ ] http://checkstyle.sourceforge.net/config_imports.html#RedundantImport
-- [ ] http://checkstyle.sourceforge.net/config_misc.html#NewlineAtEndOfFile
-- [ ] http://checkstyle.sourceforge.net/config_naming.html#StaticVariableName
+- [ ] ~http://checkstyle.sourceforge.net/config_imports.html#RedundantImport~
+- [x] http://checkstyle.sourceforge.net/config_misc.html#NewlineAtEndOfFile
+- [x] http://checkstyle.sourceforge.net/config_naming.html#StaticVariableName
 - [ ] http://checkstyle.sourceforge.net/config_modifier.html#RedundantModifier
-- [ ] http://checkstyle.sourceforge.net/config_modifier.html#ModifierOrder
+- [x] http://checkstyle.sourceforge.net/config_modifier.html#ModifierOrder
 - [ ] https://checkstyle.sourceforge.io/config_coding.html#StringLiteralEquality
 - [ ] https://checkstyle.sourceforge.io/config_coding.html#SimplifyBooleanReturn
 - [ ] https://checkstyle.sourceforge.io/config_coding.html#SimplifyBooleanExpression
